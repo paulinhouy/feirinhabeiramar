@@ -135,17 +135,16 @@ nav a:hover {
 
   nav {
     display: none;
-    position: fixed;
-    top: 60px;
-    right: 0;
+    position: absolute;
+    top: calc(100% + 0);
     left: 0;
     width: 100%;
-    height: calc(100vh - 60px);
+    max-height: auto;
     flex-direction: column;
     align-items: stretch;
     gap: 0;
     background: #c4161c;
-    padding: 8px 0;
+    padding: 0;
     border-radius: 0;
     box-shadow: 0 8px 25px rgba(120, 0, 0, 0.3);
     z-index: 30;
@@ -160,12 +159,13 @@ nav a:hover {
     font-size: 16px;
     white-space: nowrap;
     min-height: 0;
-    padding: 16px 20px;
+    padding: 14px 20px;
     width: 100%;
     display: block;
     text-align: left;
     border-radius: 0;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #fff;
   }
 
   nav a:last-child {
