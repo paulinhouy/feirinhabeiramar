@@ -1054,3 +1054,291 @@ footer small {
     font-size: 24px;
   }
 }
+
+/* ==================== IMAGENS RESPONSIVAS ==================== */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.historyImg {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .historyImg {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .historyImg {
+    margin-bottom: 15px;
+  }
+}
+
+/* ==================== INPUTS RESPONSIVOS ==================== */
+.boxes > input {
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+  .boxes > input {
+    margin-bottom: 20px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .boxes > input {
+    margin-bottom: 15px;
+    font-size: 16px;
+    padding: 12px;
+  }
+}
+
+/* ==================== CONTACT FORM RESPONSIVO ==================== */
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.contact > div {
+  padding: 30px;
+  background: #fff0f0;
+  border-radius: 8px;
+  border-left: 4px solid #c4161c;
+}
+
+.contact > div h2 {
+  margin-top: 0;
+}
+
+@media (max-width: 768px) {
+  .contact {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .contact > div {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact {
+    gap: 20px;
+    padding: 0 5%;
+  }
+
+  .contact > div {
+    padding: 15px;
+  }
+
+  .contact h2 {
+    font-size: 20px;
+  }
+
+  .contact p {
+    font-size: 13px;
+  }
+}
+
+/* ==================== TIMELINE RESPONSIVA ==================== */
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.timeline article {
+  background: #fff0f0;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid #c4161c;
+}
+
+.timeline article b {
+  display: block;
+  color: #8f0f14;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .timeline {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .timeline article {
+    padding: 15px;
+  }
+
+  .timeline article b {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .timeline {
+    gap: 12px;
+  }
+
+  .timeline article {
+    padding: 12px;
+  }
+
+  .timeline article b {
+    font-size: 14px;
+  }
+
+  .timeline article p {
+    font-size: 12px;
+  }
+}
+
+/* ==================== DETALHES PAGE ==================== */
+.detail {
+  max-width: 1120px;
+  margin: 40px auto;
+  padding: 0 7%;
+}
+
+.detail-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.detail-img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.detail-info h2 {
+  color: #8f0f14;
+  font-size: 36px;
+  margin: 0 0 20px;
+}
+
+.detail-info p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #2a0b0b;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .detail-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .detail-info h2 {
+    font-size: 28px;
+  }
+
+  .detail-info p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .detail {
+    padding: 0 5%;
+  }
+
+  .detail-content {
+    gap: 15px;
+  }
+
+  .detail-img {
+    margin-bottom: 15px;
+  }
+
+  .detail-info h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+
+  .detail-info p {
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
+}
+
+/* ==================== AJUSTES GERAIS MOBILE ==================== */
+@media (max-width: 480px) {
+  body {
+    font-size: 16px;
+  }
+
+  h1, h2, h3 {
+    line-height: 1.3;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* ==================== POLICY PAGE ==================== */
+.policy {
+  max-width: 1120px;
+  margin: 60px auto;
+  padding: 0 7%;
+}
+
+.policy h2 {
+  color: #8f0f14;
+  font-size: 28px;
+  margin: 30px 0 15px;
+  margin-top: 40px;
+}
+
+.policy p {
+  font-size: 15px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+@media (max-width: 768px) {
+  .policy {
+    margin: 40px auto;
+  }
+
+  .policy h2 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .policy {
+    padding: 0 5%;
+    margin: 30px auto;
+  }
+
+  .policy h2 {
+    font-size: 18px;
+    margin-top: 30px;
+  }
+
+  .policy p {
+    font-size: 13px;
+    text-align: left;
+  }
+}
