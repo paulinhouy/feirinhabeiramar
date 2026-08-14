@@ -142,7 +142,7 @@ nav a:hover {
   }
 
   nav {
-    display: none;
+    display: none !important;
     position: absolute;
     top: 100%;
     left: 0;
