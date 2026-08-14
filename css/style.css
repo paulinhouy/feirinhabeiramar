@@ -114,32 +114,40 @@ nav a:hover {
 /* ==================== MOBILE PEQUENO (320px - 480px) ==================== */
 @media (max-width: 480px) {
   header {
-    padding: 0 10px;
-    gap: 4px;
+    padding: 8px 10px;
+    gap: 10px;
     position: relative;
+    min-height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
   }
 
   .brand {
     margin-right: auto;
+    display: flex;
+    align-items: center;
   }
 
   .logo-img {
-    height: 50px;
+    height: 55px;
+    width: auto;
   }
 
   .hamb {
     display: block;
     font-size: 24px;
-    padding: 6px 8px;
+    padding: 8px 10px;
+    flex-shrink: 0;
   }
 
   nav {
     display: none;
     position: absolute;
-    top: calc(100% + 0);
+    top: 100%;
     left: 0;
     width: 100%;
-    max-height: auto;
+    max-height: none;
     flex-direction: column;
     align-items: stretch;
     gap: 0;
@@ -149,6 +157,7 @@ nav a:hover {
     box-shadow: 0 8px 25px rgba(120, 0, 0, 0.3);
     z-index: 30;
     overflow-y: auto;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
   }
 
   nav.active {
@@ -156,7 +165,7 @@ nav a:hover {
   }
 
   nav a {
-    font-size: 16px;
+    font-size: 15px;
     white-space: nowrap;
     min-height: 0;
     padding: 14px 20px;
@@ -166,6 +175,7 @@ nav a:hover {
     border-radius: 0;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     color: #fff;
+    min-height: auto;
   }
 
   nav a:last-child {
