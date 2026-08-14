@@ -761,9 +761,15 @@ footer small {
 }
 
 @media (max-width: 480px) {
+  body {
+    padding-bottom: 80px;
+  }
+
   footer {
-    padding: 20px 5%;
+    padding: 20px 5% 80px 5%;
     gap: 15px;
+    position: relative;
+    z-index: 10;
   }
 
   footer div {
@@ -991,7 +997,7 @@ footer small {
     width: 52px;
     height: 52px;
     right: 15px;
-    bottom: 15px;
+    bottom: 80px;
     font-size: 20px;
   }
 }
