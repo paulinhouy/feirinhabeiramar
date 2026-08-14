@@ -669,40 +669,50 @@ nav a:hover {
 
 @media (max-width: 768px) {
   .boxes {
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
     margin: 40px auto;
   }
 
   .card img {
-    height: 180px;
-  }
-
-  .card h3 {
-    font-size: 16px;
-    margin: 12px;
-  }
-
-  .card p {
-    font-size: 12px;
-  }
-}
-
-@media (max-width: 480px) {
-  .boxes {
-    grid-template-columns: 1fr;
-    gap: 15px;
-    padding: 0 5%;
-    margin: 30px auto;
-  }
-
-  .card img {
-    height: 150px;
+    height: 160px;
   }
 
   .card h3 {
     font-size: 14px;
     margin: 10px;
+  }
+
+  .card p {
+    font-size: 11px;
+    margin: 0 10px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .boxes {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 0 5%;
+    margin: 20px auto;
+  }
+
+  .card {
+    border-radius: 6px;
+  }
+
+  .card img {
+    height: 140px;
+  }
+
+  .card h3 {
+    font-size: 12px;
+    margin: 8px;
+  }
+
+  .card p {
+    font-size: 10px;
+    margin: 0 8px 8px;
   }
 }
 
@@ -1025,6 +1035,13 @@ footer small {
   margin: 0 0 15px;
 }
 
+.title p {
+  color: #2a0b0b;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
 .title span {
   display: block;
   color: #c4161c;
@@ -1038,20 +1055,38 @@ footer small {
 @media (max-width: 768px) {
   .title {
     padding: 40px 7%;
+    margin-bottom: 30px;
   }
 
   .title h1 {
     font-size: 32px;
+    margin-bottom: 12px;
+  }
+
+  .title p {
+    font-size: 14px;
   }
 }
 
 @media (max-width: 480px) {
   .title {
-    padding: 30px 5%;
+    padding: 25px 5%;
+    margin-bottom: 20px;
   }
 
   .title h1 {
     font-size: 24px;
+    margin-bottom: 10px;
+  }
+
+  .title span {
+    font-size: 11px;
+    margin-bottom: 8px;
+  }
+
+  .title p {
+    font-size: 13px;
+    line-height: 1.5;
   }
 }
 
