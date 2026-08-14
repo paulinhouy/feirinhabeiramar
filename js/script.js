@@ -43,16 +43,32 @@ document.addEventListener('DOMContentLoaded', function() {
 const items = [
   ['BOX 000', 'Artesanato'],
   ['BOX 103', 'Bijuterias e acessórios'],
-  ['BOX 701', 'Couros'],
-  ['BOX 704', 'Artesanato'],
   ['BOX 112', 'Produtos regionais'],
   ['BOX 215', 'Decoração'],
   ['BOX 326', 'Moda'],
   ['BOX 418', 'Lembranças'],
   ['BOX 509', 'Palha'],
   ['BOX 612', 'Arte'],
+  ['BOX 701', 'Couros'],
+  ['BOX 704', 'Artesanato'],
   ['BOX 728', 'Decoração'],
-  ['BOX 805', 'Rendas e crochê']
+  ['BOX 805', 'Rendas e crochê'],
+  ['BOX 115', 'Tecidos e panos'],
+  ['BOX 210', 'Cerâmica'],
+  ['BOX 320', 'Calçados'],
+  ['BOX 425', 'Jóias artesanais'],
+  ['BOX 515', 'Cestaria'],
+  ['BOX 620', 'Esculturas'],
+  ['BOX 710', 'Comidas típicas'],
+  ['BOX 800', 'Bebidas regionais'],
+  ['BOX 150', 'Bolsas e malas'],
+  ['BOX 250', 'Quadros e painéis'],
+  ['BOX 350', 'Utensílios de barro'],
+  ['BOX 450', 'Bonecas de pano'],
+  ['BOX 550', 'Plantas e flores'],
+  ['BOX 650', 'Perfumaria natural'],
+  ['BOX 750', 'Livros e publicações'],
+  ['BOX 850', 'Acessórios diversos']
 ];
 
 // ========== RENDERIZAR CARDS ==========
@@ -63,13 +79,20 @@ function render(data = items) {
   const images = [
     '1516939884455-1445c8652f83',
     '1528698827591-e19ccd7bc23d',
-    '1523779917675-b6ed3a42a561'
+    '1523779917675-b6ed3a42a561',
+    '1547925414-aba57c2a84d0',
+    '1535632066927-ab7c9ab60908',
+    '1540932239986-92a2fef318da',
+    '1565193566173-7a0ee3dbe261',
+    '1578749494546-b1962d96c520',
+    '1505740420928-5e560c06d30e',
+    '1460661419201-fd4cecdf8a8b'
   ];
 
   cards.innerHTML = data
     .map((item, i) => {
       const boxId = item[0].toLowerCase().replace(/\s+/g, '-');
-      const imageId = images[i % 3];
+      const imageId = images[i % images.length];
       return `
         <a class="card" href="detalhes-${boxId}.html">
           <img 
